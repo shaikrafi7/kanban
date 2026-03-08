@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: #ecad0a;
+  --primary: #209dd7;
+  --secondary: #753991;
+  --dark-navy: #032147;
+  --gray-text: #888888;
+}
+
+body {
+  color: var(--dark-navy);
+}
