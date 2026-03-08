@@ -1,5 +1,17 @@
 # Kanban Project Manager
 
+## Running the app
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open http://localhost:3000. For production: `npm run build` then `npm start`.
+
+Tests: `npm run test` (unit), `npm run test:e2e` (Playwright). Run `npx playwright install` before first e2e run.
+
 ## Instructions
 
 This is a skeleton project to be the basis for your Kanban project for Week 1 of the Complete AI Coder Course. See the course resources for more.
